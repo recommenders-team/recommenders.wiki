@@ -10,7 +10,7 @@ Here we detail what is the strategy to merge code to the master branch:
 
 ## Creating a Release
 The process of creating a release in the Recommenders repo has the following steps:
-1) Change the version number, that can be found in [reco_utils/\_\_init\_\_.py](reco_utils/__init__.py).
+1) Change the version number, that can be found in [reco_utils/\_\_init\_\_.py](https://github.com/Microsoft/Recommenders/reco_utils/__init__.py).
 2) Create a [tag](https://git-scm.com/book/en/v2/Git-Basics-Tagging). A tag is just an annotated pointer to a commit. For creating a tag we can do:
 ```
 git tag -a 0.1.0 -m "Recommenders version 0.1.0: first release"
