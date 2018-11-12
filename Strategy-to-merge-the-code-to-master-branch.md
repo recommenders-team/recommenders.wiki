@@ -1,3 +1,5 @@
+## Merging to master
+
 Here we detail what is the strategy to merge code to the master branch:
 
 1) In staging branch, we should generally put features of the current [milestone](https://github.com/Microsoft/Recommenders/milestone/1).
@@ -6,6 +8,7 @@ Here we detail what is the strategy to merge code to the master branch:
 4) If a developer starts working on a new feature that is not in the current milestone, it should work on an independent branch and not merge to staging. After the current milestone is finished and merged to master, the developer can start merging the new feature to staging.
 5) We will create a tag and a stale branch every time after (2) completes
 
+## Creating a Release
 The process of creating a release in the Recommenders repo has the following steps:
 1) Change the version number, that can be found in [reco_utils/__init__.py](reco_utils/__init__.py).
 2) Create a [tag](https://git-scm.com/book/en/v2/Git-Basics-Tagging). A tag is just an annotated pointer to a commit. For creating a tag we can do:
