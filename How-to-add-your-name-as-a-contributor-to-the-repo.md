@@ -13,8 +13,8 @@ Please substitute `Your Name` with the name you want to appear in the commits an
 
 To configure your user in a single repository:
 ```bash
-git config user.name "Bruce Wayne"
-git config user.email iambatman@users.noreply.github.com
+git config user.name "Your Name"
+git config user.email your-github-username@users.noreply.github.com
 ```
 To view the user and email configured in the repository:
 ```bash
