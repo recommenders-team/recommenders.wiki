@@ -9,7 +9,7 @@ git config --global user.email your-github-username@users.noreply.github.com
 ```
 Please substitute `Your Name` with the name you want to appear in the commits and `your-github-username` with your GitHub username.  
 
-*Tips and tricks: the alias `your-github-username@users.noreply.github.com` is a your default hidden email in Github. You can also use your real email if you prefer.*.
+*Tips and tricks: the alias `your-github-username@users.noreply.github.com` is a your default hidden email in Github. You can also use your real email if you prefer.*
 
 To configure your user in a single repository:
 ```bash
