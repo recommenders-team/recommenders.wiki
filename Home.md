@@ -4,3 +4,4 @@ List of topics:
 
 * [Coding Guidelines](https://github.com/Microsoft/Recommenders/wiki/Coding-Guidelines)
 * [Strategy to merge code to master branch](https://github.com/Microsoft/Recommenders/wiki/Strategy-to-merge-the-code-to-master-branch)
+* [How to add your name as a contributor to the repo](https://github.com/Microsoft/Recommenders/wiki/How-to-add-your-name-as-a-contributor-to-the-repo)
