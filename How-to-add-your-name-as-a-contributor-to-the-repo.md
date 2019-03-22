@@ -24,5 +24,5 @@ git config user.email
 
 ### Add your name in AUTHORS.md
 
-After making a contribution to the repo, please go ahead and add your name to [AUTHORS.md](https://github.com/Microsoft/Recommenders/blob/master/AUTHORS.md). Please follow the alphabetic sorting.
+After making a contribution  to the repo that you consider significant enough, please go ahead and add your name to [AUTHORS.md](https://github.com/Microsoft/Recommenders/blob/master/AUTHORS.md), in the section of contributors. Please follow the alphabetic sorting.
 
