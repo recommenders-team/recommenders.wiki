@@ -15,8 +15,8 @@ The process of creating a release in the Recommenders repository has the followi
 1) Change the version number - this can be found in [reco_utils/\_\_init\_\_.py](https://github.com/Microsoft/Recommenders/blob/master/reco_utils/__init__.py).
 2) Create a [tag](https://git-scm.com/book/en/v2/Git-Basics-Tagging). A tag is just an annotated pointer to a commit. For creating a tag we can do:
 ```
-git tag -a 0.1.0 -m "Recommenders version 0.1.0: first release"
-git push origin 0.1.0
+git tag -a 2019.02 -m "Recommenders version 2019.02: 6 new algos, new utilities, bug fixes and more"
+git push origin 2019.02
 ```
 3) Create a [release](https://help.github.com/articles/creating-releases/). A release is how GitHub shows tags to users. In other words, it is the way to ship a stable version to our users. To create a release:
 * In the [Recommenders repo](https://github.com/Microsoft/Recommenders), go to releases. 
