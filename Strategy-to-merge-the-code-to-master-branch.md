@@ -1,12 +1,10 @@
-## Merging to master
+## Merging to master branch from staging
 
-Here we detail what is the strategy to merge code to the master branch:
+Here we detail what is the strategy to merge code to master branch from our development branch, staging:
 
-1) In staging branch, we should generally put features of the current [milestone](https://github.com/Microsoft/Recommenders/milestone/1).
-2) We merge from staging to master after a customer/user has reviewed the repo, and then we have made changes based on the feedback and all the tests are passed.
-3) Except for rare cases, we should only merge from staging to master. 
-4) If a developer starts working on a new feature that is not in the current milestone, he/she should work on an independent branch. Codes in the developer's own branch will not be merged to staging in the current milestone. After the current milestone is finished and merged to master, the developer can start merging the new feature to staging.
-5) We will create a tag and a stale branch every time after (2) completes
+* Each small piece of work is called a [milestone](https://github.com/Microsoft/Recommenders/milestones), which can be composed by one or several PRs. An example of a milestone is a new algorithm or a new utility function.
+* When a milestone is finished, which should include having tests and updating the documentation, we do a PR to master.
+* After a group of milestones are finished, we consider to do a release. The releases are tracked and planned on this [board](https://github.com/Microsoft/Recommenders/projects).
 
 ## Creating a Release
 The release is a stable version of the codes in the repository.
