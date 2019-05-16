@@ -12,7 +12,7 @@ There are 3 environments:
 
 ## Existing Test List
 
-|Tests|Branch|Initiated|type|compute|
+|Tests|Branch|Initiated|Type|Compute|
 |--|--|--|--|--|
 |gpu_unit_tests<br/>gpu_unit_tests_win|master|PR|unit|gpu|
 |gpu_unit_tests_staging<br/>gpu_unit_tests_staging_win|staging|PR|unit|gpu| 
