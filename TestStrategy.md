@@ -14,21 +14,21 @@ There are 3 environments:
 
 |Tests|Branch|Initiated|type|compute|
 |--|--|--|--|--|
-|1. gpu_unit_tests|master|PR|unit|gpu|
-|2. gpu_unit_tests_staging|staging|PR|unit|gpu| 
-|3. nightly|master|nightly|smoke and integration|cpu|
-|4. nightly_gpu|master|nightly|smoke and integration|gpu|
-|5. nightly_spark|master|nightly|smoke and integration|spark|
-|6. nightly_spark_staging|staging|nightly|smoke and integration|spark|
-|7. nightly_staging|staging|nightly|smoke and integration|cpu|
-|8. notebooks_gpu_unit_tests|master|PR|notebooks|gpu|
-|9. notebooks_gpu_unit_tests_staging|staging|PR|notebooks|gpu|
-|10. notebooks_spark_unit_tests|master|PR|notebooks|spark|
-|11. notebooks_spark_unit_tests_staging|staging|PR|notebooks|spark|
-|12. notebooks_unit_tests|master|PR|notebooks|cpu|
-|13. notebooks_unit_tests_staging|staging|PR|notebooks|cpu|
-|14. spark_unit_tests|master|PR|unit|spark|
-|15. spark_unit_test_staging|staging|PR|unit|spark|
-|16. unit_tests|master|PR|unit|cpu|
-|17. unit_tests_staging|staging|PR|unit|cpu|
+|gpu_unit_tests<br/>gpu_unit_tests_win|master|PR|unit|gpu|
+|gpu_unit_tests_staging<br/>gpu_unit_tests_staging_win|staging|PR|unit|gpu| 
+|nightly<br/>nightly_win|master|nightly|smoke and integration|cpu|
+|nightly_gpu<br/>nightly_gpu_win|master|nightly|smoke and integration|gpu|
+|nightly_spark<br/>nightly_spark_win|master|nightly|smoke and integration|spark|
+|nightly_spark_staging<br/>nightly_spark_staging_win|staging|nightly|smoke and integration|spark|
+|nightly_staging<br/>nightly_staging_win|staging|nightly|smoke and integration|cpu|
+|notebooks_gpu_unit_tests<br/>notebooks_gpu_unit_tests_win|master|PR|notebooks|gpu|
+|notebooks_gpu_unit_tests_staging<br/>notebooks_gpu_unit_tests_staging_win|staging|PR|notebooks|gpu|
+|notebooks_spark_unit_tests<br/>notebooks_spark_unit_tests_win|master|PR|notebooks|spark|
+|notebooks_spark_unit_tests_staging<br/>notebooks_spark_unit_tests_staging_win|staging|PR|notebooks|spark|
+|notebooks_unit_tests<br/>notebooks_unit_tests_win|master|PR|notebooks|cpu|
+|notebooks_unit_tests_staging<br/>notebooks_unit_tests_staging_win|staging|PR|notebooks|cpu|
+|spark_unit_tests<br/>spark_unit_tests_win|master|PR|unit|spark|
+|spark_unit_test_staging<br/>spark_unit_test_staging_win|staging|PR|unit|spark|
+|unit_tests<br/>unit_tests_win|master|PR|unit|cpu|
+|unit_tests_staging<br/>unit_tests_staging_win|staging|PR|unit|cpu|
 
