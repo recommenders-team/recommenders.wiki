@@ -14,6 +14,8 @@ There are 3 environments:
 
 |Tests|Branch|Initiated|Type|Compute|
 |--|--|--|--|--|
+|unit_tests<br/>unit_tests_win|master|PR|unit|cpu|
+|unit_tests_staging<br/>unit_tests_staging_win|staging|PR|unit|cpu|
 |gpu_unit_tests<br/>gpu_unit_tests_win|master|PR|unit|gpu|
 |gpu_unit_tests_staging<br/>gpu_unit_tests_staging_win|staging|PR|unit|gpu| 
 |nightly<br/>nightly_win|master|nightly|smoke and integration|cpu|
@@ -31,6 +33,5 @@ There are 3 environments:
 |notebooks_unit_tests_staging<br/>notebooks_unit_tests_staging_win|staging|PR|notebooks|cpu|
 |spark_unit_tests<br/>spark_unit_tests_win|master|PR|unit|spark|
 |spark_unit_test_staging<br/>spark_unit_test_staging_win|staging|PR|unit|spark|
-|unit_tests<br/>unit_tests_win|master|PR|unit|cpu|
-|unit_tests_staging<br/>unit_tests_staging_win|staging|PR|unit|cpu|
+
 
