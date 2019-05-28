@@ -39,8 +39,10 @@ There are 3 environments:
 |Existing<br/>Tests|Initiated|Test<br/>Type|Compute|Experiment|AMLCompute|VM|Nodes|
 |--|--|--|--|--|--|--|--|
 |unit_tests<br/>unit_tests_win|PR|unit|cpu|cpu_unit_tests|Reco_cpu_test|standard_nc6_v3|0..4|
-|unit_tests_staging<br/>unit_tests_staging_win|PR|unit|cpu|cpu_unit_tests|Reco_cpu_test|standard_nc6_v3|0..4|
-|gpu_unit_tests<br/>gpu_unit_tests_win|PR|unit|gpu|gpu_unit_tests|Reco_gpu_test|standard_d3_v2|0..4|
-|gpu_unit_tests_staging<br/>gpu_unit_tests_staging_win|PR|unit|gpu|gpu_unit_tests|Reco_gpu_test|standard_d3_v2|0..4|
-|nightly<br/>nightly_win|nightly|smoke and integration|cpu|nightly_smoke_cpu<br/>nightly_int_cpu|reco_nightly_cpu|standard_nc6_v3|0..4|
-|nightly_gpu<br/>nightly_gpu_win|nightly|smoke and integration|gpu|nightly_smoke_gpu<br/>nightly_int_gpu|reco_nightly_gpu|standard_d3_v2|0..4|
+|unit_tests_staging<br/>unit_tests_staging_win|PR|unit|cpu|cpu_unit_tests|Reco-cpu-test|standard_nc6_v3|0..4|
+|gpu_unit_tests<br/>gpu_unit_tests_win|PR|unit|gpu|gpu_unit_tests|Reco-gpu-test|standard_d3_v2|0..4|
+|gpu_unit_tests_staging<br/>gpu_unit_tests_staging_win|PR|unit|gpu|gpu_unit_tests|Reco-gpu-test|standard_d3_v2|0..4|
+|nightly<br/>nightly_win|nightly|smoke and integration|cpu|nightly_smoke_cpu<br/>nightly_int_cpu|reco-nightly-cpu|standard_nc6_v3|0..4|
+|nightly_gpu<br/>nightly_gpu_win|nightly|smoke and integration|gpu|nightly_smoke_gpu<br/>nightly_int_gpu|reco-nightly-gpu|standard_d3_v2|0..4|
+
+*NOTE:* AMLCompute does NOT allow underscores in the name so dashes were used instead.
