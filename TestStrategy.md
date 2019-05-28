@@ -38,7 +38,7 @@ There are 3 environments:
 
 |Existing<br/>Tests|Initiated|Test<br/>Type|Compute|Experiment|AMLCompute|VM|Nodes|
 |--|--|--|--|--|--|--|--|
-|unit_tests<br>/>unit_tests_win|PR|unit|cpu|cpu_unit_tests|Reco_cpu_test|standard_nc6_v3|0..4|
+|unit_tests<br/>unit_tests_win|PR|unit|cpu|cpu_unit_tests|Reco_cpu_test|standard_nc6_v3|0..4|
 |unit_tests_staging<br/>unit_tests_staging_win|PR|unit|cpu|cpu_unit_tests|Reco_cpu_test|standard_nc6_v3|0..4|
 |gpu_unit_tests<br/>gpu_unit_tests_win|PR|unit|gpu|gpu_unit_tests|Reco_gpu_test|standard_d3_v2|0..4|
 |gpu_unit_tests_staging<br/>gpu_unit_tests_staging_win|PR|unit|gpu|gpu_unit_tests|Reco_gpu_test|standard_d3_v2|0..4|
