@@ -21,7 +21,7 @@ There are 3 environments:
 |nightly_spark<br/>nightly_spark_win|master|nightly|smoke and integration|spark|
 |nightly_spark_staging<br/>nightly_spark_staging_win|staging|nightly|smoke and integration|spark|
 |nightly_staging<br/>nightly_staging_win|staging|nightly|smoke and integration|cpu|
-|nightly_gpu_staging<br/>nightly_gpu_staging_win|staging|nightly|smoke and integration|cpu|
+|nightly_gpu_staging<br/>nightly_gpu_staging_win|staging|nightly|smoke and integration|gpu|
 |notebooks_gpu_unit_tests<br/>notebooks_gpu_unit_tests_win|master|PR|notebooks|gpu|
 |notebooks_gpu_unit_tests_staging<br/>notebooks_gpu_unit_tests_staging_win|staging|PR|notebooks|gpu|
 |notebooks_spark_unit_tests<br/>notebooks_spark_unit_tests_win|master|PR|notebooks|spark|
