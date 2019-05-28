@@ -36,7 +36,7 @@ There are 3 environments:
 
 ## AzureML Test Info
 
-|Existing<br/>Tests|New<br/>Pipeline|Initiated|Test<br/>Type|Compute|Experiment|AMLCompute|VM|Nodes|
+|Existing<br/>Tests|New<br/>Pipeline|Initiated|Test<br/>Type|Compute|Experiment|AMLCompute<br/>clustername|VM|Nodes|
 |--|--|--|--|--|--|--|--|--|
 |unit_tests<br/>unit_tests_win|unit_tests |PR|unit|cpu|cpu_unit_tests|reco-cpu-test|standard_nc6_v3|0..4|
 |unit_tests_staging<br/>unit_tests_staging_win|unit_tests |PR|unit|cpu|cpu_unit_tests|reco-cpu-test|standard_d3_v2|0..4|
