@@ -76,6 +76,7 @@ Plans:
     <tr>
         <td>New pipeline</td>
         <td>Prior pipelines</td>
+         <td>which tests</td>
         <td>test markers</td>
         <td>generate_conda_file</td>
         <td>experiment</td>
@@ -84,6 +85,7 @@ Plans:
     <tr>
         <td rowspan=2>unit_tests</td>
         <td> unit_tests</td>
+        <td rowspan=2>tests/unit</td>
         <td rowspan=2>not notebook and not spark and not gpu</td>
         <td rowspan=4>base</td>
         <td rowspan=2>cpu_unit_tests</td>
@@ -95,6 +97,7 @@ Plans:
     <tr>
         <td rowspan=2>gpu_unit_tests</td>
         <td> gpu_unit_tests</td>
+        <td rowspan=2>tests/unit</td>
         <td rowspan=2>not notebook and not spark and gpu</td>
     </tr>
     <tr>
