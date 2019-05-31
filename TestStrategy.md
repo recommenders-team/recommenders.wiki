@@ -84,7 +84,7 @@ Plans:
     </tr>
     <tr>
         <td rowspan=2>unit_tests</td>
-        <td> unit_tests</td>
+        <td> unit_tests - 86 tests</td>
         <td rowspan=2>tests/unit</td>
         <td rowspan=2>not notebook and not spark and not gpu</td>
         <td rowspan=4>base</td>
@@ -92,15 +92,15 @@ Plans:
         <td rowspan=2>reco_cpu_test</td>
     </tr>
     <tr>
-        <td> unit_tests_staging</td>
+        <td> unit_tests_staging - 86 tests</td>
     </tr>
     <tr>
         <td rowspan=2>gpu_unit_tests</td>
-        <td> gpu_unit_tests</td>
+        <td> gpu_unit_tests - 34 tests</td>
         <td rowspan=2>tests/unit</td>
         <td rowspan=2>not notebook and not spark and gpu</td>
     </tr>
     <tr>
-        <td> gpu_unit_tests_staging</td>
+        <td> gpu_unit_tests_staging - 34 tests</td>
     </tr>   
     
