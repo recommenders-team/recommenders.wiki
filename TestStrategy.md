@@ -59,12 +59,20 @@ Plans:
 
 <table>
     <tr>
-        <td>New test</td>
-        <td>Prior</td>
+        <td>New pipeline</td>
+        <td>Prior pipelines</td>
+        <td>test markers</td>
+        <td>generate_conda_file</td>
+        <td>experiment</td>
+        <td>AML Compute Clustername</td>
     </tr>
     <tr>
         <td rowspan=2>unit_tests</td>
         <td> unit_tests</td>
+        <td rowspan=2>not notebook and not spark and not gpu</td>
+        <td rowspan=4>base</td>
+        <td rowspan=2>cpu_unit_tests</td>
+        <td rowspan=2>reco_cpu_test</td>
     </tr>
     <tr>
         <td> unit_tests_staging</td>
@@ -72,6 +80,7 @@ Plans:
     <tr>
         <td rowspan=2>gpu_unit_tests</td>
         <td> gpu_unit_tests</td>
+        <td rowspan=2>not notebook and not spark and gpu</td>
     </tr>
     <tr>
         <td> gpu_unit_tests_staging</td>
