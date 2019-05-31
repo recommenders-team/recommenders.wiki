@@ -10,6 +10,8 @@ There are 3 environments:
 - GPU
 - Spark
 
+
+
 ## Existing Test List
 
 |Num|Tests|Branch|Initiated|Type|Compute|
@@ -33,6 +35,13 @@ There are 3 environments:
 |17.|notebooks_unit_tests_staging<br/>notebooks_unit_tests_staging_win|staging|PR|notebooks|cpu|
 |18.|spark_unit_tests<br/>spark_unit_tests_win|master|PR|unit|spark|
 |19.|spark_unit_test_staging<br/>spark_unit_test_staging_win|staging|PR|unit|spark|
+
+Updates:
+As of May 2019, the DevOps pipelines for Recommenders is private.  There were 19 original pipelines for linux tests and now 19 additional pipelines were added to execute tests on Windows. That's a total of 83 pipelines. There are two pipelines for each test, one triggered by master PRs and one triggered by staging PRs.
+
+Plans:
+1. In the new test strategy, the master and staging pipelines are combined into one pipeline that can be triggered by either master or staging.
+2. DevOps templates are being created to abstract common info in the pipelines and to simplify maintenance.
 
 ## AzureML Test Info
 
