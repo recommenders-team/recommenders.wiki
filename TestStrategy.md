@@ -9,7 +9,21 @@ There are 3 environments:
 - CPU
 - GPU
 - Spark
-
+> 
+A script, generate_conda_file.py is used to create conda environments for test use. It will create a base cpu environment or gpu along with other combinations. reco_base is the basic, cpu environment. For example:
+> 
+```
+  conda_env = "reco_base"
+  if args.gpu and args.pyspark:
+        conda_env = "reco_full"
+    elif args.gpu:
+        conda_env = "reco_gpu"
+    elif args.pyspark:
+        conda_env = "reco_pyspark"
+```
+> 
+The environment is dynamically generated during the test run.
+> 
 
 
 ## Existing Test List
@@ -56,6 +70,7 @@ Plans:
 
 *NOTE:* AMLCompute does NOT allow underscores in the name so dashes were used instead.
 
+## Status
 
 <table>
     <tr>
