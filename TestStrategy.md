@@ -55,3 +55,25 @@ Plans:
 |nightly_gpu<br/>nightly_gpu_win|nightly_gpu |nightly|smoke and integration|gpu|nightly_smoke_gpu<br/>nightly_int_gpu|reco-nightly-gpu|standard_nc6_v2|0..4|
 
 *NOTE:* AMLCompute does NOT allow underscores in the name so dashes were used instead.
+
+
+<table>
+    <tr>
+        <td>New test</td>
+        <td>Prior</td>
+    </tr>
+    <tr>
+        <td rowspan=2>unit_tests</td>
+        <td> unit_tests</td>
+    </tr>
+    <tr>
+        <td> unit_tests_staging</td>
+    </tr>
+    <tr>
+        <td rowspan=2>gpu_unit_tests</td>
+        <td> gpu_unit_tests</td>
+    </tr>
+    <tr>
+        <td> gpu_unit_tests_staging</td>
+    </tr>   
+    
