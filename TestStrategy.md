@@ -35,20 +35,20 @@ The environment is dynamically generated during the test run.
 |3.|gpu_unit_tests<br/>gpu_unit_tests_win|master|PR|unit|gpu|
 |4.|gpu_unit_tests_staging<br/>gpu_unit_tests_staging_win|staging|PR|unit|gpu| 
 |5.|nightly<br/>nightly_win|master|nightly|smoke and integration|cpu|
-|6.|nightly_gpu<br/>nightly_gpu_win|master|nightly|smoke and integration|gpu|
-|7.|nightly_spark<br/>nightly_spark_win|master|nightly|smoke and integration|spark|
-|8.|nightly_spark_staging<br/>nightly_spark_staging_win|staging|nightly|smoke and integration|spark|
-|9.|nightly_staging<br/>nightly_staging_win|staging|nightly|smoke and integration|cpu|
-|10.|nightly_master<br/>nightly_staging_win|master|nightly|smoke and integration|cpu|
-|11.|nightly_gpu_staging<br/>nightly_gpu_staging_win|staging|nightly|smoke and integration|gpu|
-|12.|notebooks_gpu_unit_tests<br/>notebooks_gpu_unit_tests_win|master|PR|notebooks|gpu|
-|13.|notebooks_gpu_unit_tests_staging<br/>notebooks_gpu_unit_tests_staging_win|staging|PR|notebooks|gpu|
-|14.|notebooks_spark_unit_tests<br/>notebooks_spark_unit_tests_win|master|PR|notebooks|spark|
-|15.|notebooks_spark_unit_tests_staging<br/>notebooks_spark_unit_tests_staging_win|staging|PR|notebooks|spark|
-|16.|notebooks_unit_tests<br/>notebooks_unit_tests_win|master|PR|notebooks|cpu|
-|17.|notebooks_unit_tests_staging<br/>notebooks_unit_tests_staging_win|staging|PR|notebooks|cpu|
-|18.|spark_unit_tests<br/>spark_unit_tests_win|master|PR|unit|spark|
-|19.|spark_unit_test_staging<br/>spark_unit_test_staging_win|staging|PR|unit|spark|
+|6.|nightly_staging<br/>nightly_staging_win|staging|nightly|smoke and integration|cpu|
+|7.|nightly_gpu<br/>nightly_gpu_win|master|nightly|smoke and integration|gpu|
+|8.|nightly_gpu_staging<br/>nightly_gpu_staging_win|staging|nightly|smoke and integration|gpu|
+|9.|nightly_spark<br/>nightly_spark_win|master|nightly|smoke and integration|spark|
+|10.|nightly_spark_staging<br/>nightly_spark_staging_win|staging|nightly|smoke and integration|spark|
+|11.|spark_unit_tests<br/>spark_unit_tests_win|master|PR|unit|spark|
+|12.|spark_unit_test_staging<br/>spark_unit_test_staging_win|staging|PR|unit|spark|
+|13.|notebooks_unit_tests<br/>notebooks_unit_tests_win|master|PR|notebooks|cpu|
+|14.|notebooks_unit_tests_staging<br/>notebooks_unit_tests_staging_win|staging|PR|notebooks|cpu|
+|15.|notebooks_gpu_unit_tests<br/>notebooks_gpu_unit_tests_win|master|PR|notebooks|gpu|
+|16.|notebooks_gpu_unit_tests_staging<br/>notebooks_gpu_unit_tests_staging_win|staging|PR|notebooks|gpu|
+|17.|notebooks_spark_unit_tests<br/>notebooks_spark_unit_tests_win|master|PR|notebooks|spark|
+|18.|notebooks_spark_unit_tests_staging<br/>notebooks_spark_unit_tests_staging_win|staging|PR|notebooks|spark|
+|19.|Recommenders<br/>repo stats<br/>|||||
 
 Updates:
 As of May 2019, the DevOps pipelines for Recommenders is private.  There were 19 original pipelines for linux tests and now 19 additional pipelines were added to execute tests on Windows. That's a total of 83 pipelines. There are two pipelines for each test, one triggered by master PRs and one triggered by staging PRs.
