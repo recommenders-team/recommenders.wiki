@@ -59,16 +59,19 @@ Plans:
 
 ## AzureML Test Info
 
-|Existing<br/>Tests|New<br/>Pipeline|Initiated|Test<br/>Type|Compute|Experiment|AMLCompute<br/>clustername|VM|Nodes|
+|Existing<br/>Tests|New<br/>Pipeline|Initiated|Test<br/>Type|Compute|AMLCompute<br/>clustername|Experiment|VM|Nodes|
 |--|--|--|--|--|--|--|--|--|
-|unit_tests<br/>unit_tests_win|unit_tests |PR|unit|cpu|cpu_unit_tests|reco-cpu-test|standard_nc6_v3|0..4|
-|unit_tests_staging<br/>unit_tests_staging_win|unit_tests |PR|unit|cpu|cpu_unit_tests|reco-cpu-test|standard_d3_v2|0..4|
-|gpu_unit_tests<br/>gpu_unit_tests_win|gpu_unit_tests |PR|unit|gpu|gpu_unit_tests|reco-gpu-test|standard_nc6_v2|0..4|
-|gpu_unit_tests_staging<br/>gpu_unit_tests_staging_win|gpu_unit_tests|PR|unit|gpu|gpu_unit_tests|reco-gpu-test|standard_nc6_v2 |0..4|
-|nightly<br/>nightly_win|nightly_cpu |nightly|smoke and integration|cpu|nightly_smoke_cpu<br/>nightly_int_cpu|reco-nightly-cpu|standard_d3_v2|0..4|
-|nightly_gpu<br/>nightly_gpu_win|nightly_gpu |nightly|smoke and integration|gpu|nightly_smoke_gpu<br/>nightly_int_gpu|reco-nightly-gpu|standard_nc6_v2|0..4|
+|unit_tests<br/>unit_tests_win|unit_tests |PR|unit|cpu|reco-cpu-test|cpu_unit_tests|standard_nc6_v3|0..4|
+|unit_tests_staging<br/>unit_tests_staging_win|unit_tests |PR|unit|cpu|reco-cpu-test|cpu_unit_tests|standard_d3_v2|0..4|
+|gpu_unit_tests<br/>gpu_unit_tests_win|gpu_unit_tests |PR|unit|gpu|reco-gpu-test|gpu_unit_tests|standard_nc6_v2|0..4|
+|gpu_unit_tests_staging<br/>gpu_unit_tests_staging_win|gpu_unit_tests|PR|unit|gpu|reco-gpu-test|gpu_unit_tests|standard_nc6_v2 |0..4|
+|nightly<br/>nightly_win|nightly_cpu |nightly|smoke and integration|cpu|reco-nightly-cpu|nightly_smoke_cpu<br/>nightly_integration_cpu|standard_d3_v2|0..4|
+|nightly_gpu<br/>nightly_gpu_win|nightly_gpu |nightly|smoke and integration|gpu|reco-nightly-gpu|nightly_smoke_gpu<br/>nightly_integration_gpu|standard_nc6_v2|0..4|
+|notebooks_unit_tests|notebook_unit_tests|PR|notebooks|cpu|notebooks_unit_tests|reco-nightly-cpu|standard_d3_v2|0..4|
+|notebooks_gpu_unit_tests|notebook_gpu_unit_tests|PR|notebooks|gpu|notebooks_unit_tests|reco-nightly-gpu|standard_nc6_v2|0..4|
 
 *NOTE:* AMLCompute does NOT allow underscores in the name so dashes were used instead.
+Notebook testing is using the reco-nightly-cpu and -gpu compute as it may not be necessary to create more computes. General usage will show if that is accurate.
 
 ## Status
 
