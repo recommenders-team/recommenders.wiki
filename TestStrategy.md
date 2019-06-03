@@ -67,8 +67,8 @@ Plans:
 |gpu_unit_tests_staging<br/>gpu_unit_tests_staging_win|gpu_unit_tests|PR|unit|gpu|reco-gpu-test|gpu_unit_tests|standard_nc6_v2 |0..4|
 |nightly<br/>nightly_win|nightly_cpu |nightly|smoke and integration|cpu|reco-nightly-cpu|nightly_smoke_cpu<br/>nightly_integration_cpu|standard_d3_v2|0..4|
 |nightly_gpu<br/>nightly_gpu_win|nightly_gpu |nightly|smoke and integration|gpu|reco-nightly-gpu|nightly_smoke_gpu<br/>nightly_integration_gpu|standard_nc6_v2|0..4|
-|notebooks_unit_tests|notebook_unit_tests|PR|notebooks|cpu|notebooks_unit_tests|reco-nightly-cpu|standard_d3_v2|0..4|
-|notebooks_gpu_unit_tests|notebook_gpu_unit_tests|PR|notebooks|gpu|notebooks_unit_tests|reco-nightly-gpu|standard_nc6_v2|0..4|
+|notebooks_unit_tests|notebook_unit_tests|PR|notebooks|cpu|reco-nightly-cpu|notebooks_unit_tests|standard_d3_v2|0..4|
+|notebooks_gpu_unit_tests|notebook_gpu_unit_tests|PR|notebooks|gpu|reco-nightly-gpu|notebooks_gpu_unit_tests|standard_nc6_v2|0..4|
 
 *NOTE:* AMLCompute does NOT allow underscores in the name so dashes were used instead.
 Notebook testing is using the reco-nightly-cpu and -gpu compute as it may not be necessary to create more computes. General usage will show if that is accurate.
