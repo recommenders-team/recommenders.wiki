@@ -73,6 +73,14 @@ Plans:
 *NOTE:* AMLCompute does NOT allow underscores in the name so dashes were used instead.
 Notebook testing is using the reco-nightly-cpu and -gpu compute as it may not be necessary to create more computes. General usage will show if that is accurate.
 
+## Github Badges
+
+|Badge|Test|
+|--|--|
+|Linux CPU|Nightly|
+|Linux GPU|Nightly GPU|
+|Linux Spark|Nightly Spark|
+
 ## Status
 
 <table>
