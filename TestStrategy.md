@@ -69,6 +69,9 @@ Plans:
 |nightly_gpu<br/>nightly_gpu_win|nightly_gpu |nightly|smoke and integration|gpu|reco-nightly-gpu|nightly_smoke_gpu<br/>nightly_integration_gpu|standard_nc6_v2|0..4|
 |notebooks_unit_tests|notebook_unit_tests|PR|notebooks|cpu|reco-nightly-cpu|notebooks_smoke_cpu<br/>notebooks_integration_cpu|standard_d3_v2|0..4|
 |notebooks_gpu_unit_tests|notebook_gpu_unit_tests|PR|notebooks|gpu|reco-nightly-gpu|notebooks_smoke_gpu<br/>notebooks_integration_gpu|standard_nc6_v2|0..4|
+|notebooks_spark_unit_tests|notebook_spark_unit_tests|PR|notebooks|cpu|reco-nightly-cpu|notebooks_spark_cpu|standard_d3_v2|0..4|
+|spark_unit_tests|spark_unit_tests|PR|spark|cpu|reco-cpu-test|pyspark_unit_tests|standard_d3_v2|0..4|
+
 
 *NOTE:* AMLCompute does NOT allow underscores in the name so dashes were used instead.
 Notebook testing is using the reco-nightly-cpu and -gpu compute as it may not be necessary to create more computes. General usage will show if that is accurate.
