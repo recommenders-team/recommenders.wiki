@@ -34,7 +34,7 @@ The environment is dynamically generated during the test run.
 |2.|unit_tests_staging<br/>unit_tests_staging_win|staging|PR|unit|cpu|
 |3.|gpu_unit_tests<br/>gpu_unit_tests_win|master|PR|unit|gpu|
 |4.|gpu_unit_tests_staging<br/>gpu_unit_tests_staging_win|staging|PR|unit|gpu| 
-|5.|nightly<br/>nightly_win|master|nightly|smoke and integration|cpu|
+|5.|nightly_cpu<br/>nightly_win|master|nightly|smoke and integration|cpu|
 |6.|nightly_staging<br/>nightly_staging_win|staging|nightly|smoke and integration|cpu|
 |7.|nightly_gpu<br/>nightly_gpu_win|master|nightly|smoke and integration|gpu|
 |8.|nightly_gpu_staging<br/>nightly_gpu_staging_win|staging|nightly|smoke and integration|gpu|
@@ -65,8 +65,9 @@ Plans:
 |unit_tests_staging<br/>unit_tests_staging_win|unit_tests |PR|unit|cpu|reco-cpu-test|cpu_unit_tests|standard_d3_v2|0..4|
 |gpu_unit_tests<br/>gpu_unit_tests_win|gpu_unit_tests |PR|unit|gpu|reco-gpu-test|gpu_unit_tests|standard_nc6_v2|0..4|
 |gpu_unit_tests_staging<br/>gpu_unit_tests_staging_win|gpu_unit_tests|PR|unit|gpu|reco-gpu-test|gpu_unit_tests|standard_nc6_v2 |0..4|
-|nightly<br/>nightly_win|nightly_cpu |nightly|smoke and integration|cpu|reco-nightly-cpu|nightly_smoke_cpu<br/>nightly_integration_cpu|standard_d3_v2|0..4|
-|nightly_gpu<br/>nightly_gpu_win|nightly_gpu |nightly|smoke and integration|gpu|reco-nightly-gpu|nightly_smoke_gpu<br/>nightly_integration_gpu|standard_nc6_v2|0..4|
+|nightly<br/>nightly_win|nightly_cpu_tests |nightly|smoke and integration|cpu|reco-nightly-cpu|nightly_smoke_cpu<br/>nightly_integration_cpu|standard_d3_v2|0..4|
+|nightly_gpu<br/>nightly_gpu_win|nightly_gpu_tests |nightly|smoke and integration|gpu|reco-nightly-gpu|nightly_smoke_gpu<br/>nightly_integration_gpu|standard_nc6_v2|0..4|
+|nightly_spark|nightly_spark_tests |nightly|smoke and spark|cpu|reco-nightly-cpu|nightly_spark_cpu|standard_d3_v2|0..4|
 |notebooks_unit_tests|notebook_unit_tests|PR|notebooks|cpu|reco-nightly-cpu|notebooks_smoke_cpu<br/>notebooks_integration_cpu|standard_d3_v2|0..4|
 |notebooks_gpu_unit_tests|notebook_gpu_unit_tests|PR|notebooks|gpu|reco-nightly-gpu|notebooks_smoke_gpu<br/>notebooks_integration_gpu|standard_nc6_v2|0..4|
 |notebooks_spark_unit_tests|notebook_spark_unit_tests|PR|notebooks|cpu|reco-nightly-cpu|notebooks_spark_cpu|standard_d3_v2|0..4|
