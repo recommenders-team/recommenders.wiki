@@ -91,32 +91,65 @@ Notebook testing is using the reco-nightly-cpu and -gpu compute as it may not be
 
 <table>
     <tr>
-        <td>New pipeline</td>
-        <td>Prior pipelines</td>
-        <td>test markers</td>
-        <td>generate_conda_file</td>
-        <td>num of tests</td>
-        <td>released to staging?</td>
+        <th>New pipeline</td>
+        <th>generate_conda_file</td>
+        <th>num of tests</td>
+        <th>released to staging?</td>
     </tr>
     <tr>
-        <td rowspan=2>unit_tests</td>
-        <td> unit_tests</td>
-        <td rowspan=2>not notebook and not spark and not gpu</td>
-        <td rowspan=4>base</td>
-        <td rowspan=2>86</td>
-        <td rowspan=2></td>
+        <td>unit_tests</td>
+        <td>base</td>
+        <td>86</td>
+        <td>Y</td>
     </tr>
     <tr>
-        <td> unit_tests_staging - 86 tests</td>
+        <td>gpu_unit_tests</td>
+        <td>--gpu</td>
+        <td>34</td>
+        <td>Y</td>
     </tr>
     <tr>
-        <td rowspan=2>gpu_unit_tests</td>
-        <td> gpu_unit_tests</td>
-        <td rowspan=2>tests/unit</td>
-        <td rowspan=2>not notebook and not spark and gpu</td>
-        <td >34</td>
+        <td>nightly_cpu_tests</td>
+        <td>base</td>
+        <td>27 </td>
+        <td ></td>
+    </tr>
+        <tr>
+        <td>nightly_gpu_tests</td>
+        <td>--gpu </td>
+        <td>15</td>
     </tr>
     <tr>
-        <td> gpu_unit_tests_staging - 34 tests</td>
-    </tr>   
-    
+        <td>notebooks_unit_tests</td>
+        <td>base </td>
+        <td>9 </td>
+        <td ></td>
+    </tr>
+    <tr>
+        <td>notebooks_gpu_unit_tests</td>
+        <td>--gpu </td>
+        <td>6 </td>
+        <td ></td>
+    </tr>
+    <tr>
+        <td>notebooks_spark_unit_tests</td>
+        <td>base </td>
+        <td>6</td>
+        <td ></td>    
+    </tr>
+    <tr>
+        <td>spark_unit_tests</td>
+        <td >spark</td>
+        <td>16 </td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>nightly_spark_tests</td>
+        <td>spark </td>
+        <td>9</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td colspan=2>Total</td>
+        <td>208</td>
+</tr>
