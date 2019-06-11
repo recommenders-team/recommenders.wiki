@@ -59,14 +59,16 @@ Plans:
 
 ## AzureML Test Info
 
+AzureML is used only for tests that run on Linux.
+
 |Existing<br/>Tests|New<br/>Pipeline|Initiated|Test<br/>Type|Compute|AMLCompute<br/>clustername|Experiment|VM|Nodes|
 |--|--|--|--|--|--|--|--|--|
-|unit_tests<br/>unit_tests_win|unit_tests |PR|unit|cpu|reco-cpu-test|cpu_unit_tests|standard_nc6_v3|0..4|
-|unit_tests_staging<br/>unit_tests_staging_win|unit_tests |PR|unit|cpu|reco-cpu-test|cpu_unit_tests|standard_d3_v2|0..4|
-|gpu_unit_tests<br/>gpu_unit_tests_win|gpu_unit_tests |PR|unit|gpu|reco-gpu-test|gpu_unit_tests|standard_nc6_v2|0..4|
-|gpu_unit_tests_staging<br/>gpu_unit_tests_staging_win|gpu_unit_tests|PR|unit|gpu|reco-gpu-test|gpu_unit_tests|standard_nc6_v2 |0..4|
-|nightly<br/>nightly_win|nightly_cpu_tests |nightly|smoke and integration|cpu|reco-nightly-cpu|nightly_smoke_cpu<br/>nightly_integration_cpu|standard_d3_v2|0..4|
-|nightly_gpu<br/>nightly_gpu_win|nightly_gpu_tests |nightly|smoke and integration|gpu|reco-nightly-gpu|nightly_smoke_gpu<br/>nightly_integration_gpu|standard_nc6_v2|0..4|
+|unit_tests|unit_tests |PR|unit|cpu|reco-cpu-test|cpu_unit_tests|standard_nc6_v3|0..4|
+|unit_tests_staging|unit_tests |PR|unit|cpu|reco-cpu-test|cpu_unit_tests|standard_d3_v2|0..4|
+|gpu_unit_tests|gpu_unit_tests |PR|unit|gpu|reco-gpu-test|gpu_unit_tests|standard_nc6_v2|0..4|
+|gpu_unit_tests_staging|gpu_unit_tests|PR|unit|gpu|reco-gpu-test|gpu_unit_tests|standard_nc6_v2 |0..4|
+|nightly|nightly_cpu_tests |nightly|smoke and integration|cpu|reco-nightly-cpu|nightly_smoke_cpu<br/>nightly_integration_cpu|standard_d3_v2|0..4|
+|nightly_gpu|nightly_gpu_tests |nightly|smoke and integration|gpu|reco-nightly-gpu|nightly_smoke_gpu<br/>nightly_integration_gpu|standard_nc6_v2|0..4|
 |nightly_spark|nightly_spark_tests |nightly|smoke and spark|cpu|reco-nightly-cpu|nightly_spark_cpu|standard_d3_v2|0..4|
 |notebooks_unit_tests|notebook_unit_tests|PR|notebooks|cpu|reco-nightly-cpu|notebooks_smoke_cpu<br/>notebooks_integration_cpu|standard_d3_v2|0..4|
 |notebooks_gpu_unit_tests|notebook_gpu_unit_tests|PR|notebooks|gpu|reco-nightly-gpu|notebooks_smoke_gpu<br/>notebooks_integration_gpu|standard_nc6_v2|0..4|
@@ -91,29 +93,28 @@ Notebook testing is using the reco-nightly-cpu and -gpu compute as it may not be
     <tr>
         <td>New pipeline</td>
         <td>Prior pipelines</td>
-         <td>which tests</td>
         <td>test markers</td>
         <td>generate_conda_file</td>
-        <td>experiment</td>
-        <td>AML Compute Clustername</td>
+        <td>num of tests</td>
+        <td>released to staging?</td>
     </tr>
     <tr>
         <td rowspan=2>unit_tests</td>
-        <td> unit_tests - 86 tests</td>
-        <td rowspan=2>tests/unit</td>
+        <td> unit_tests</td>
         <td rowspan=2>not notebook and not spark and not gpu</td>
         <td rowspan=4>base</td>
-        <td rowspan=2>cpu_unit_tests</td>
-        <td rowspan=2>reco_cpu_test</td>
+        <td rowspan=2>86</td>
+        <td rowspan=2></td>
     </tr>
     <tr>
         <td> unit_tests_staging - 86 tests</td>
     </tr>
     <tr>
         <td rowspan=2>gpu_unit_tests</td>
-        <td> gpu_unit_tests - 34 tests</td>
+        <td> gpu_unit_tests</td>
         <td rowspan=2>tests/unit</td>
         <td rowspan=2>not notebook and not spark and gpu</td>
+        <td >34</td>
     </tr>
     <tr>
         <td> gpu_unit_tests_staging - 34 tests</td>
