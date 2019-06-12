@@ -63,8 +63,8 @@ AzureML is used only for tests that run on Linux.
 
 |Existing<br/>Tests|New<br/>Pipeline|Initiated|Test<br/>Type|Compute|AMLCompute<br/>clustername|Experiment|VM|Nodes|
 |--|--|--|--|--|--|--|--|--|
-|unit_tests|unit_tests |PR|unit|cpu|reco-cpu-test|cpu_unit_tests|standard_nc6_v3|0..4|
-|unit_tests_staging|unit_tests |PR|unit|cpu|reco-cpu-test|cpu_unit_tests|standard_d3_v2|0..4|
+|unit_tests|unit_tests |PR|unit|cpu|reco-cpu-test2|cpu_unit_tests|standard_nc6_v3|0..4|
+|unit_tests_staging|unit_tests |PR|unit|cpu|reco-cpu-test2|cpu_unit_tests|standard_d3_v2|0..4|
 |gpu_unit_tests|gpu_unit_tests |PR|unit|gpu|reco-gpu-test|gpu_unit_tests|standard_nc6_v2|0..4|
 |gpu_unit_tests_staging|gpu_unit_tests|PR|unit|gpu|reco-gpu-test|gpu_unit_tests|standard_nc6_v2 |0..4|
 |nightly|nightly_cpu_tests |nightly|smoke and integration|cpu|reco-nightly-cpu|nightly_smoke_cpu<br/>nightly_integration_cpu|standard_d3_v2|0..4|
