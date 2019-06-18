@@ -70,8 +70,8 @@ AzureML is used only for tests that run on Linux.
 |nightly|nightly_cpu_tests |nightly|smoke and integration|cpu|reco-nightly-cpu|nightly_smoke_cpu<br/>nightly_integration_cpu|standard_d3_v2|0..4|
 |nightly_gpu|nightly_gpu_tests |nightly|smoke and integration|gpu|reco-nightly-gpu|nightly_smoke_gpu<br/>nightly_integration_gpu|standard_nc6_v2|0..4|
 |nightly_spark|nightly_spark_tests |nightly|smoke and spark|cpu|reco-nightly-cpu|nightly_spark_cpu|standard_d3_v2|0..4|
-|notebooks_unit_tests|notebook_unit_tests|PR|notebooks|cpu|reco-nightly-cpu|notebooks_smoke_cpu<br/>notebooks_integration_cpu|standard_d3_v2|0..4|
-|notebooks_gpu_unit_tests|notebook_gpu_unit_tests|PR|notebooks|gpu|reco-nightly-gpu|notebooks_smoke_gpu<br/>notebooks_integration_gpu|standard_nc6_v2|0..4|
+|notebooks_unit_tests|notebook_unit_tests|PR|notebooks|cpu|reco-nightly-cpu|notebooks_unit_cpu|standard_d3_v2|0..4|
+|notebooks_gpu_unit_tests|notebook_gpu_unit_tests|PR|notebooks|gpu|reco-nightly-gpu|notebooks_unit_gpu|standard_nc6_v2|0..4|
 |notebooks_spark_unit_tests|notebook_spark_unit_tests|PR|notebooks|cpu|reco-nightly-cpu|notebooks_spark_cpu|standard_d3_v2|0..4|
 |spark_unit_tests|spark_unit_tests|PR|spark|cpu|reco-cpu-test|pyspark_unit_tests|standard_d3_v2|0..4|
 
