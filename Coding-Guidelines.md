@@ -12,6 +12,7 @@ Here are some coding guidelines that we have adopted in this repo.
 * [Minimum Viable Product](#minimum-viable-product)
 * [Publish Often Publish Early](#publish-often-publish-early)
 * [User feedback before making a release](#user-feedback-before-making-a-release)
+* [If our code is going to fail, let it fails fast](#if-our-code-is-going-to-fail-let-it-fails-fast)
 
 ## Test Driven Development
 
