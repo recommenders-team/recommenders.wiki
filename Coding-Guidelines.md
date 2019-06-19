@@ -185,3 +185,29 @@ A product cycle is not finished until we get feedback from a user, we have made 
 * See our [branch merging strategy](https://github.com/Microsoft/Recommenders/wiki/Strategy-to-merge-the-code-to-master-branch).
 
 </details>
+
+## If our code is going to fail, let it fails fast
+Make sure that our code has checkers for inputs and other intermediate variables to ensure that if the code is going to fail, it fails as soon as possible
+
+<details>
+<summary><em>Click here to see some examples</em></summary>
+
+Function with no checkers:
+```
+def division(a, b, c):
+    d = some_function(a, b)
+    e = some_other_function(a, d)
+    return e/c # this will fail and raise a ZeroDivisionError if c=0
+```
+Function with checkers:
+```
+def division(a, b, c):
+    if c == 0: # this will raise an exception if c=0 early so we don't need to compute the subsequent functions
+        raise ValueError("c can't be 0")
+    d = some_function(a, b)
+    e = some_other_function(a, d)
+    return e/c
+```
+
+
+</details>
