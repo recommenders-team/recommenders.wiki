@@ -79,6 +79,20 @@ AzureML is used only for tests that run on Linux.
 *NOTE:* AMLCompute does NOT allow underscores in the name so dashes were used instead.
 Notebook testing is using the reco-nightly-cpu and -gpu compute as it may not be necessary to create more computes. General usage will show if that is accurate.
 
+## Number of Tests
+
+|Tests|Number of tests|
+|--|--|
+|unit_tests|86|
+|gpu_unit_tests|34|
+|nightly_cpu|27|
+|nightly_gpu|15|
+|nightly_spark|9|
+|notebooks_unit|9|
+|notebooks_gpu_unit|6|
+|notebooks_spark_unit|6|
+|spark_unit_test|16|
+
 ## Github Badges
 
 |Badge|Test|
