@@ -81,7 +81,7 @@ Notebook testing is using the reco-nightly-cpu and -gpu compute as it may not be
 
 ## Number of Tests
 
-|Tests|Number of tests|
+|Tests|Number of tests <br/>Tot num = Times 2 due to Linux+Windows|
 |--|--|
 |unit_tests|86|
 |gpu_unit_tests|34|
