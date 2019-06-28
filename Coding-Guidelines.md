@@ -11,7 +11,6 @@ Here are some coding guidelines that we have adopted in this repo.
 * [You are not going to need it](#you-are-not-going-to-need-it)
 * [Minimum Viable Product](#minimum-viable-product)
 * [Publish Often Publish Early](#publish-often-publish-early)
-* [User feedback before making a release](#user-feedback-before-making-a-release)
 * [If our code is going to fail, let it fails fast](#if-our-code-is-going-to-fail-let-it-fails-fast)
 
 ## Test Driven Development
@@ -174,16 +173,6 @@ Even before we have an MVP, get the code base working and doing something, even 
 <summary><em>Click here to see some examples</em></summary>
 
 We make sure that in between MVPs all the code that goes to the branches staging or master passes the tests.
-
-</details>
-
-## User feedback before making a release
-A product cycle is not finished until we get feedback from a user, we have made changes based on the feedback and all the tests are passing.
-
-<details>
-<summary><em>Click here to see some examples</em></summary>
-
-* See our [branch merging strategy](https://github.com/Microsoft/Recommenders/wiki/Strategy-to-merge-the-code-to-master-branch).
 
 </details>
 
