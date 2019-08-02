@@ -6,6 +6,7 @@ Here are some coding guidelines that we have adopted in this repo.
 * [Do not Repeat Yourself](#do-not-repeat-yourself)
 * [Single Responsibility](#single-responsibility)
 * [Python and Docstrings Style](#python-and-docstrings-style)
+* [Python PEP 8 Style Guide for Python Code](#python-pep-8-style-guide-for-python-code)
 * [The Zen of Python](#the-zen-of-python)
 * [Evidence-Based Software Design](#evidence-based-software-design)
 * [You are not going to need it](#you-are-not-going-to-need-it)
@@ -79,7 +80,11 @@ We use [Google style](http://sphinxcontrib-napoleon.readthedocs.io/en/latest/exa
 * [Black formatting on Notebooks](https://github.com/csurfer/blackcellmagic).
 * [Docstring with Google style](http://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html).
 
-</details>
+</details>  
+
+## Python PEP 8 Style Guide for Python Code  
+The creators of the main Python distribution (Guido van Rossum et. al) have provided a documentation on best practices for coding conventions which we have decided to adopt for this repository. It defines everything from naming conventions, indentation guidelines, block vs inline comments, how to use trailing commas and so on.   
+Please find the full guide [here](https://www.python.org/dev/peps/pep-0008/)   
 
 ## The Zen of Python
 We follow the [Zen of Python](https://www.python.org/dev/peps/pep-0020/) when developing general Python code, for PySpark code, please see the note (1) at the end of this section.
