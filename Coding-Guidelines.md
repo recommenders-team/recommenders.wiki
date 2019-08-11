@@ -176,8 +176,8 @@ We make sure that in between MVPs all the code that goes to the branches staging
 
 </details>
 
-## If our code is going to fail, let it fails fast
-Make sure that our code has checkers for inputs and other intermediate variables to ensure that if the code is going to fail, it fails as soon as possible
+## If it is going to fail, let it fail fast
+Make sure that our code has sanity checks for all input parameters checking the validity of data to match the functional bounds to ensure that if the code is going to fail, then it fails as soon as possible.
 
 <details>
 <summary><em>Click here to see some examples</em></summary>
