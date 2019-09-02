@@ -1,0 +1,2 @@
+* Slides for hands-on tutorial ([ppt](https://recodatasets.blob.core.windows.net/kdd2019/kdd2019_recommenders.pptx), [pdf](https://recodatasets.blob.core.windows.net/kdd2019/kdd2019_recommenders.pdf)) 
+given at [KDD 2019](https://www.kdd.org/kdd2019/hands-on-tutorials)
