@@ -1,2 +1,3 @@
 * Slides for hands-on tutorial ([ppt](https://recodatasets.blob.core.windows.net/kdd2019/kdd2019_recommenders.pptx), [pdf](https://recodatasets.blob.core.windows.net/kdd2019/kdd2019_recommenders.pdf)) 
 given at [KDD 2019](https://www.kdd.org/kdd2019/hands-on-tutorials)
+* Example Jupyter notebooks from hands-on [lab](https://github.com/Azure-Samples/azure-python-labs/tree/master/6-azureml-movie-recommendation) from [PyCon 2019](https://us.pycon.org/2019/about/).
