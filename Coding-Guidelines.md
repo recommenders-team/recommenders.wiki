@@ -6,7 +6,6 @@ Here are some coding guidelines that we have adopted in this repo.
 * [Do not Repeat Yourself](#do-not-repeat-yourself)
 * [Single Responsibility](#single-responsibility)
 * [Python and Docstrings Style](#python-and-docstrings-style)
-* [Python PEP 8 Style Guide for Python Code](#python-pep-8-style-guide-for-python-code)
 * [The Zen of Python](#the-zen-of-python)
 * [Evidence-Based Software Design](#evidence-based-software-design)
 * [You are not going to need it](#you-are-not-going-to-need-it)
@@ -20,7 +19,7 @@ We use [Test Driven Development (TDD)](https://en.wikipedia.org/wiki/Test-driven
 
 Apart from unit tests, we also have nightly builds with smoke and integration tests. For more information about the differences, see a [quick introduction to unit, smoke and integration tests](https://miguelgfierro.com/blog/2018/a-beginners-guide-to-python-testing/).
 
-You can find a guide on how to manually execute all the tests in the [TESTS.md](https://github.com/Microsoft/Recommenders/blob/master/TESTS.md)
+You can find a guide on how to manually execute all the tests in the [tests folder](https://github.com/microsoft/recommenders/blob/master/tests/README.md).
 
 <details>
 <summary><em>Click here to see some examples</em></summary>
@@ -69,7 +68,8 @@ def test(test_set):
 
 
 ## Python and Docstrings Style
-We use the automatic style formatter [Black](https://github.com/ambv/black). See the installation guide for [VSCode](https://github.com/ambv/black#visual-studio-code) and [PyCharm](https://github.com/ambv/black#pycharm).
+We use the automatic style formatter [Black](https://github.com/ambv/black). See the installation guide for [VSCode](https://github.com/ambv/black#visual-studio-code) and [PyCharm](https://github.com/ambv/black#pycharm). Black supersets
+the well-known style guide [PEP 8](https://www.python.org/dev/peps/pep-0008/), defined by Guido van Rossum and collaborators. PEP 8 defines everything from naming conventions, indentation guidelines, block vs inline comments, how to use trailing commas and so on.
 
 We use [Google style](http://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html) for formatting the docstrings.
 
@@ -80,11 +80,7 @@ We use [Google style](http://sphinxcontrib-napoleon.readthedocs.io/en/latest/exa
 * [Black formatting on Notebooks](https://github.com/csurfer/blackcellmagic).
 * [Docstring with Google style](http://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html).
 
-</details>  
-
-## Python PEP 8 Style Guide for Python Code  
-The creators of the main Python distribution (Guido van Rossum et. al) have provided documentations on best practices for coding conventions which we have decided to adopt for this repository. It defines everything from naming conventions, indentation guidelines, block vs inline comments, how to use trailing commas and so on.   
-Please find the full guide [here](https://www.python.org/dev/peps/pep-0008/)   
+</details>     
 
 ## The Zen of Python
 We follow the [Zen of Python](https://www.python.org/dev/peps/pep-0020/) when developing general Python code, for PySpark code, please see the note (1) at the end of this section.
