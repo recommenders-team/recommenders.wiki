@@ -1,10 +1,10 @@
 # Documentation 
 
-Recommender documentation is alive on [readthedoc](https://microsoft-recommenders.readthedocs.io/en/latest/)
+Recommenders documentation is alive on [readthedoc](https://microsoft-recommenders.readthedocs.io/en/latest/).
 
 # Presentations
 
-The work in Microsoft Recommenders have been presented in a few events. Materials like PowerPoint slides used in these presentations can be found below
+The work in Microsoft Recommenders have been presented in a few events. Materials like PowerPoint slides used in these presentations can be found below.
 
 * Slides for hands-on tutorial ([ppt](https://recodatasets.blob.core.windows.net/kdd2019/kdd2019_recommenders.pptx), [pdf](https://recodatasets.blob.core.windows.net/kdd2019/kdd2019_recommenders.pdf)) 
 given at [KDD 2019](https://www.kdd.org/kdd2019/hands-on-tutorials)
