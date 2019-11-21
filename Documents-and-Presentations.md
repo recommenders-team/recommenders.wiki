@@ -7,6 +7,7 @@ Recommenders documentation is alive on [readthedoc](https://microsoft-recommende
 The work in Microsoft Recommenders have been presented in a few events. Materials like PowerPoint slides used in these presentations can be found below.
 
 * Slides for hands-on tutorial ([ppt](https://recodatasets.blob.core.windows.net/kdd2019/kdd2019_recommenders.pptx), [pdf](https://recodatasets.blob.core.windows.net/kdd2019/kdd2019_recommenders.pdf)) 
-given at [KDD 2019](https://www.kdd.org/kdd2019/hands-on-tutorials)
+given at [KDD 2019](https://www.kdd.org/kdd2019/hands-on-tutorials).
+* Slides for talk ([ppt](https://recodatasets.blob.core.windows.net/odsc/odsc_recommenders.pptx), [pdf](https://recodatasets.blob.core.windows.net/odsc/odsc_recommenders.pdf)) given at [ODSC Europe 2019](https://odsc.com/london/).
 * Example Jupyter notebooks from hands-on [lab](https://github.com/Azure-Samples/azure-python-labs/tree/master/6-azureml-movie-recommendation) from [PyCon 2019](https://us.pycon.org/2019/about/).
 * Recommenders repository overview [slides](https://www.slideshare.net/MiguelFierro1/recommenders-repository-deep-dive).
