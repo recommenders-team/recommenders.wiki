@@ -7,3 +7,4 @@ List of topics:
 * [How to add your name as a contributor to the repo](https://github.com/Microsoft/Recommenders/wiki/How-to-add-your-name-as-a-contributor-to-the-repo)
 * [Recommenders Test Strategy](https://github.com/Microsoft/Recommenders/wiki/Test-Strategy)
 * [Documents and Presentations](https://github.com/microsoft/recommenders/wiki/Documents-and-Presentations)
+* [Public Links to Recommenders Repo](https://github.com/microsoft/recommenders/wiki/Public-Links-to-Recommenders-Repo)
