@@ -13,3 +13,4 @@ given at [KDD 2019](https://www.kdd.org/kdd2019/hands-on-tutorials).
 * Slides for talk ([ppt](https://recodatasets.blob.core.windows.net/odsc/odsc_recommenders.pptx), [pdf](https://recodatasets.blob.core.windows.net/odsc/odsc_recommenders.pdf)) given at [ODSC Europe 2019](https://odsc.com/london/).
 * Example Jupyter notebooks from hands-on [lab](https://github.com/Azure-Samples/azure-python-labs/tree/master/6-azureml-movie-recommendation) from [PyCon 2019](https://us.pycon.org/2019/about/).
 * Recommenders repository overview [slides](https://www.slideshare.net/MiguelFierro1/recommenders-repository-deep-dive).
+* Slides for talk ([ppt](https://recodatasets.blob.core.windows.net/icdm2018/democratizing_recommendation.pptx)) given at [ICDM 2018](http://icdm2018.org/).
