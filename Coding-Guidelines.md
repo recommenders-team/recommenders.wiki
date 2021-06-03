@@ -72,6 +72,7 @@ We use the automatic style formatter [Black](https://github.com/ambv/black). See
 the well-known style guide [PEP 8](https://www.python.org/dev/peps/pep-0008/), defined by Guido van Rossum and collaborators. PEP 8 defines everything from naming conventions, indentation guidelines, block vs inline comments, how to use trailing commas and so on.
 
 We use [Google style](http://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html) for formatting the docstrings.
+See also the [Sphinx documentation](https://sublime-and-sphinx-guide.readthedocs.io/en/latest/index.html), which is used to compile the docstrings.
 
 <details>
 <summary><em>Click here to see some examples</em></summary>
