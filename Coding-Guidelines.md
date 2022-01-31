@@ -33,12 +33,12 @@ You can find a guide on how to manually execute all the tests in the [tests fold
 
 ## Do not Repeat Yourself
 
-[Don't Repeat Yourself (DNRY)](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself) by refactoring common code.
+[Do not Repeat Yourself (DNRY)](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself) by refactoring common code.
 
 <details>
 <summary><em>Click here to see some examples</em></summary>
 
-* See how we are using [DRY when testing our notebooks](tests/notebooks_common.py). 
+* See how we are using [DNRY when testing our notebooks](tests/notebooks_common.py). 
 
 </details>
 
