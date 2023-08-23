@@ -31,6 +31,7 @@ uid                  [ultimate] Your Name <your-github-username@users.noreply.gi
 ssb   rsa4096/DD7F 2016-03-10
 ```
 Your GPG key ID is the string after `rsa4096/` and before the date. In the example above, the GPG key ID is `3AA5C34371567BD2`.
+
 7. Generate the public key using the GPG key ID.
 ```bash
 $ gpg --armor --export YOUR_GPG_KEY_ID
