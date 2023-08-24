@@ -2,6 +2,15 @@
 
 To improve the security of the repository, we require all [commits to be signed](https://docs.github.com/en/authentication/managing-commit-signature-verification). In every pull request, a [DCO](https://probot.github.io/apps/dco/) app checks whether the commits are signed.
 
+## Simplest way to sign commits
+
+The simplest way to sign commits from a terminal is by following these steps:
+
+1. Make sure you have configured your name with `git config user.name` and email with `git config user.email` ([see more details on how to configure it](https://github.com/recommenders-team/recommenders/wiki/How-to-add-your-name-as-a-contributor-to-the-repo)).
+1. Add `-s` to every commit. For example: `$ git commit -s -m "your commit message"`.
+
+To ensure your commits are signed, when you enter the command `git log`, you should see `Signed-off-by: Your Name <your-github-username@users.noreply.github.com>` in the output.
+
 ## Signing commits with GPG on Linux
 
 GPG is a tool that allows you to [sign commits](https://docs.github.com/en/authentication/managing-commit-signature-verification/signing-commits). To enable GPG, follow the next steps: 
@@ -47,4 +56,4 @@ $ git config user.signingkey YOUR_GPG_KEY_ID
 $ git commit -s -m "your commit message"
 ```
 
-To ensure your commit are signed, when you enter the command `git log`, you should see `Signed-off-by: Your Name <your-github-username@users.noreply.github.com>` in the output.
+To ensure your commits are signed, when you enter the command `git log`, you should see `Signed-off-by: Your Name <your-github-username@users.noreply.github.com>` in the output.
