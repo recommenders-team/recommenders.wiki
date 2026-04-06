@@ -16,4 +16,4 @@ given at [KDD 2019](https://www.kdd.org/kdd2019/hands-on-tutorials).
 * Recommenders repository overview [slides](https://www.slideshare.net/MiguelFierro1/recommenders-repository-deep-dive).
 * Slides for talk ([ppt](https://recodatasets.z20.web.core.windows.net/icdm2018/democratizing_recommendation.pptx)) given at [ICDM 2018](http://icdm2018.org/).
 * Blog post: Build a real-time recommendation API on Azure [link](https://docs.microsoft.com/en-us/azure/architecture/reference-architectures/ai/real-time-recommendation).
-* Presentation of Recommenders to the Linux Foundation [link](https://github.com/recommenders-team/resources/blob/main/presentations/Presentation%20LF%20Recommendenders.pdf)
+* Presentation of Recommenders to the Linux Foundation [link](https://github.com/recommenders-team/resources/blob/main/presentations/Presentation%20LF%20Recommendenders.pdf).
